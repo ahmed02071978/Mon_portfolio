@@ -1,37 +1,51 @@
-!/*style.generale */  
+/* Importation de la police Roboto depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Style général */
 body {
-    font-family: Arial, sans-serif;
+    font-family: "Roboto", sans-serif;
     margin: 0;
     padding: 0;
     background-color: #f4f4f4;
     color: #333;
 }
-/*entete*/      
+
+/* Entête */
 header {
     background-color: #17365D;
-    color: #White;
-    padding: 20;
+    color: white;
     text-align: center;
 }
-/*NAVIGATION*/
+
+/* Navigation */
 nav ul {
     list-style-type: none;
     display: flex;
     background-color: #17365D;
     gap: 30px;
-    padding: 0px;
+    padding: 0;
     overflow: hidden;
 }
-nav a  {
+
+nav li {
+    display: inline; /* instruction 3 */
+    margin: 0 15px;
+}
+
+nav a {
     color: white;
     text-decoration: none;
-    fon
-    display: inline;
-}nav a:hover {
+    font-weight: bold;
+    font-size: 18px;
+    display: inline-block;
+}
+
+nav a:hover {
     color: orange;
     background-color: #111;
 }
-/*section*/
+
+/* Section */
 section {
     padding: 25px;
     margin: 20px;
@@ -39,10 +53,12 @@ section {
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
-/*titre*/
+
+/* Titres */
 h1, h2, h3 {
     color: #17365D;
 }
+
 button {
     background-color: #17365D;
     color: white;
@@ -51,7 +67,8 @@ button {
     cursor: pointer;
     border-radius: 4px;
 }
-/pied de page*/
+
+/* Pied de page */
 footer {
     background-color: #17365D;
     color: white;
@@ -60,4 +77,19 @@ footer {
     position: fixed;
     bottom: 0;
     width: 100%;
+}
+
+/* Classe utilitaire */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #e0e0e0;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
